@@ -181,6 +181,42 @@ export default function Home() {
 
 
       {/* =====================================================
+          SHOWREEL
+      ===================================================== */}
+
+      <section className="showreel-section" id="showreel">
+        <div className="showreel-heading">
+          <Reveal>
+            <p className="section-label">THE SHOWREEL</p>
+            <h2>
+              A glimpse of <span>what I create.</span>
+            </h2>
+          </Reveal>
+          <Reveal delay={100}>
+            <p className="showreel-description">
+              A selection of edits, motion design and visual stories.
+            </p>
+          </Reveal>
+        </div>
+
+        <Reveal delay={150}>
+          <div className="showreel-video-frame">
+            <video
+              className="showreel-video"
+              src="/videos/showreel.mp4"
+              autoPlay
+              muted
+              loop
+              playsInline
+              controls
+              preload="metadata"
+              aria-label="SVEDITZ video editing showreel"
+            />
+          </div>
+        </Reveal>
+      </section>
+
+      {/* =====================================================
           SELECTED WORK
       ===================================================== */}
 
@@ -341,6 +377,16 @@ export default function Home() {
 
             <Reveal delay={340}>
               <div className="final-cta-buttons">
+
+                {/* BOOK A DISCOVERY CALL */}
+
+                <a
+                  href="/book"
+                  className="final-cta-button"
+                >
+                  <span className="final-cta-button-text">BOOK A FREE 15-MINUTE CALL</span>
+                  <span className="final-cta-button-arrow">↗</span>
+                </a>
 
                 {/* WHATSAPP */}
 

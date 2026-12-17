@@ -252,6 +252,69 @@ h1 span {
   margin-inline: auto;
 }
 
+
+/* =========================================================
+   SHOWREEL
+========================================================= */
+
+.showreel-section {
+  width: min(1400px, calc(100% - 10vw));
+  margin: 0 auto;
+  padding: 90px 0 130px;
+}
+
+.showreel-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 38px;
+}
+
+.showreel-heading .section-label {
+  margin-bottom: 20px;
+}
+
+.showreel-heading h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(42px, 5.5vw, 76px);
+  line-height: .98;
+  letter-spacing: -.055em;
+  font-weight: 500;
+}
+
+.showreel-heading h2 span {
+  color: #777;
+}
+
+.showreel-description {
+  max-width: 300px;
+  margin-bottom: 5px;
+  color: #888;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.showreel-video-frame {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #292929;
+  border-radius: 8px;
+  background: #080808;
+  box-shadow: 0 25px 90px rgba(0, 0, 0, .38);
+}
+
+.showreel-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 78vh;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #050505;
+}
+
 /* =========================================================
    WORK
 ========================================================= */
@@ -1654,6 +1717,37 @@ h1 span {
     max-width: none;
     padding-left: 20px;
     padding-right: 20px;
+  }
+
+  .showreel-section {
+    width: calc(100% - 40px);
+    padding: 75px 0 90px;
+  }
+
+  .showreel-heading {
+    display: block;
+    margin-bottom: 26px;
+  }
+
+  .showreel-heading h2 {
+    font-size: clamp(38px, 11vw, 58px);
+    line-height: .95;
+    letter-spacing: -3px;
+  }
+
+  .showreel-description {
+    max-width: 320px;
+    margin-top: 18px;
+    font-size: 12px;
+  }
+
+  .showreel-video-frame {
+    border-radius: 5px;
+  }
+
+  .showreel-video {
+    max-height: none;
+    aspect-ratio: 16 / 9;
   }
 
   .work-section {
